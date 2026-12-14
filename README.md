@@ -1,4 +1,4 @@
-# Небольшие полезные вещи на Rust, Python и JavaScript.
+### Небольшие полезные вещи на Rust, Python и JavaScript.
 
 ## Стек
 
