@@ -14,4 +14,4 @@ Shipping fast, breaking nothing (hopefully). Vibe-coding desktop utilities and w
 
 ## Links
 
-- [Hugging Face](https://huggingface.co)
+[![Product Hunt](https://shields.io)](https://producthunt.com)
