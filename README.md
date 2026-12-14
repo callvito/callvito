@@ -1,16 +1,14 @@
-## Hi there 👋
+# vito
 
-<!--
-**callvito/callvito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Небольшие полезные вещи на Rust, Python и JavaScript.
 
-Here are some ideas to get you started:
+## Стек
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Rust` · `Python` · `JavaScript`
+
+## Проекты
+
+- **Monika Assistant** — десктопный ассистент в стиле DDLC: зрение экрана, напоминания и действия на компьютере.
+- **Отбой** — минималистичный таймер выключения компьютера для Windows.
+- **AntiAFK** — нативное приложение для Windows с настраиваемыми клавишами и интервалами.
+- **Утро с кофе** — Telegram-бот с мини-приложением: 100 рецептов, фото и пошаговые инструкции.
