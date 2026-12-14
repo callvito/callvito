@@ -1,5 +1,3 @@
-# vito
-
 Небольшие полезные вещи на Rust, Python и JavaScript.
 
 ## Стек
