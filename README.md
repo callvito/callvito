@@ -1,6 +1,6 @@
 # vito
 
-Small useful things in Rust, Python, and JavaScript.
+Shipping fast, breaking nothing (hopefully). Vibe-coding desktop utilities and web stuff in Rust, Python, and JS.
 
 ## Stack
 
