@@ -1,12 +1,14 @@
-### Небольшие полезные вещи на Rust, Python и JavaScript.
+# vito
 
-## Стек
+Small useful things in Rust, Python, and JavaScript.
+
+## Stack
 
 `Rust` · `Python` · `JavaScript`
 
-## Проекты
+## Projects
 
-- **Monika Assistant** — лендинг десктопного AI-компаньона в стиле DDLC.
-- **Отбой** — минималистичный таймер выключения компьютера для Windows.
-- **AntiAFK** — нативное приложение для Windows с настраиваемыми клавишами и интервалами.
-- **Dino Master** — NEAT-бот для Chrome Dino: обучение в симуляторе на Python и запуск в реальном Chrome.
+- **Monika Assistant** — landing page for a DDLC-style desktop AI companion.
+- **Otboy** — a minimalist PC shutdown timer for Windows.
+- **AntiAFK** — a native Windows app with configurable keys and intervals.
+- **Dino Master** — a NEAT bot for Chrome Dino: trained in a Python simulator, runs in real Chrome.
