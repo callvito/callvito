@@ -13,3 +13,4 @@ Small useful things in Rust, Python, and JavaScript.
 - **AntiAFK** — a native Windows app with configurable keys and intervals.
 - **Dino Master** — a NEAT bot for Chrome Dino: trained in a Python simulator, runs in real Chrome.
 - **Screen Curtain** — fullscreen black/photo overlay toggled by global hotkeys; click-through and never steals focus (Windows, PowerShell).
+- **Keyboard Gamepad** — Windows virtual Xbox 360 gamepad driven by keyboard and mouse via ViGEmBus
