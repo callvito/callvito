@@ -1,6 +1,6 @@
 # vito
 
-Shipping fast, breaking nothing (hopefully). Vibe-coding desktop utilities and web stuff in Rust, Python, and JS.
+Small useful things in Rust, Python, and JavaScript.
 
 ## Stack
 
@@ -11,3 +11,5 @@ Shipping fast, breaking nothing (hopefully). Vibe-coding desktop utilities and w
 - **Monika Assistant** — landing page for a DDLC-style desktop AI companion.
 - **Otboy** — a minimalist PC shutdown timer for Windows.
 - **AntiAFK** — a native Windows app with configurable keys and intervals.
+- **Dino Master** — a NEAT bot for Chrome Dino: trained in a Python simulator, runs in real Chrome.
+- **Screen Curtain** — fullscreen black/photo overlay toggled by global hotkeys; click-through and never steals focus (Windows, PowerShell).
